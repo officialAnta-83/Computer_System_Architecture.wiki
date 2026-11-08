@@ -1,1 +1,1 @@
-<img width="1200" height="512" alt="1b5e0d6f-cbe3-4158-a73e-479865da04f9" src="https://github.com/user-attachments/assets/e7983a9c-826a-43f9-b96e-bff5a4287137" />
+<img width="1200" height="500" alt="detailed-view-of-a-contemporary-circuit-board-with-cpu-microchip-and-components-perfect-for-tech-presentations-and-illustrations-ai-generative-photo" src="https://github.com/user-attachments/assets/7e4bd281-406e-4cc0-90e8-e7621ff1817c" />
