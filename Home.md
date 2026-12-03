@@ -8,3 +8,5 @@ It will guide any person to a well identified spectra about Computer Architectur
 
 
 I hope it will help.... Enjoy!
+
+Copyright © 2026 Antabin Das. All rights reserved.
